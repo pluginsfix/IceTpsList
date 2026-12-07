@@ -1,0 +1,27 @@
+name: IceTpsList
+version: '${project.version}'
+main: pluginsfix.icetpslist.IceTpsList
+api-version: '1.21'
+author: pluginsfix
+folia-supported: true
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  icetps:
+    description: Show server TPS status list and manage IceTpsList
+    aliases:
+      - tpslist
+      - itps
+    permission: icetpslist.use
+
+permissions:
+  icetpslist.use:
+    description: Allow viewing TPS status list
+    default: op
+  icetpslist.notify:
+    description: Receive automatic alerts when TPS drops
+    default: op
+  icetpslist.admin:
+    description: Allow reloading IceTpsList configuration
+    default: op

@@ -1,0 +1,21 @@
+config-version: 1
+
+monitor:
+  check-interval-seconds: 5
+  alert-cooldown-seconds: 60
+  alert-statuses:
+    - low
+    - critical
+
+tab-list:
+  enabled: false
+
+thresholds:
+  excellent:
+    min-tps: 18.0
+  normal:
+    min-tps: 16.5
+  low:
+    min-tps: 13.0
+  critical:
+    min-tps: 0.0

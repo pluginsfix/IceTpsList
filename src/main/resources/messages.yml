@@ -1,0 +1,48 @@
+statuses:
+  excellent: "&#55FF55Отлично"
+  normal: "&#FFFF00Нормально"
+  low: "&#FB8808Плохо"
+  critical: "&#FF5555Критично"
+  unknown: "&fНеизвестно"
+
+command:
+  no-permission:
+    - "[message] &#FB8808▶ &fНедостаточно &#FB8808прав на использование &fданной команды!"
+    - "[sound] BLOCK_ANVIL_LAND"
+
+  reloaded:
+    - "[message] &#FFFF00◆ &fКонфигурация плагина &#FFFF00успешно перезагружена&f!"
+    - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+
+  usage:
+    - "[message] &#FB8808▶ &fНеверная команда. Используйте: &#FFFF00/icetps help"
+    - "[sound] BLOCK_ANVIL_LAND"
+
+  help:
+    - "[message] "
+    - "[message] &#FFFF00▶ &fСписок доступных команд:"
+    - "[message] "
+    - "[message]   &#FFFF00◆ &f/icetps &8— &fпоказать текущий TPS и статус сервера"
+    - "[message]   &#FFFF00◆ &f/icetps help &8— &fпоказать справку по командам"
+    - "[message]   &#FFFF00◆ &f/icetps reload &8— &fперезагрузить конфигурацию"
+    - "[message] "
+
+tps-list:
+  - "[message] "
+  - "[message] &#FFFF00▶ &fСостояние производительности сервера:"
+  - "[message] "
+  - "[message]   &#FFFF00◆ &fОбщий статус: {status_1m}"
+  - "[message]   &#FFFF00◆ &fTPS (1м / 5м / 15м): &#FFFF00{tps_1m} &8({status_1m}&8) &8/ &#FFFF00{tps_5m} &8({status_5m}&8) &8/ &#FFFF00{tps_15m} &8({status_15m}&8)"
+  - "[message]   &#FFFF00◆ &fВремя тика (MSPT): &#FFFF00{mspt} мс"
+  - "[message]   &#FFFF00◆ &fИгроков онлайн: &#FFFF00{online}&8/&f{max_players}"
+  - "[message] "
+
+alert:
+  low-tps:
+    - "[message] &#FB8808▶ &fВнимание! Низкий TPS сервера: &#FB8808{tps_1m} &8({status_1m}&8)"
+    - "[actionbar] &#FB8808▶ &fTPS: &#FB8808{tps_1m} &8({status_1m}&8)"
+    - "[sound] BLOCK_NOTE_BLOCK_BASS"
+
+tab:
+  header: "&#FFFF00▶ &fTPS: &#FFFF00{tps_1m} &8({status_1m}&8)"
+  footer: "&#FFFF00◆ &fMSPT: &#FFFF00{mspt} мс &8| &fОнлайн: &#FFFF00{online}&8/&f{max_players}"
